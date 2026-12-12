@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dihadi · Work today. Paid today.</title>
+    <meta name="description" content="Local job and skill matching for daily-wage workers. Wages locked before you travel, works on any phone.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='black'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia'>d</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<header class="nav" id="nav">
+    <div class="nav-inner">
+        <a href="#/" class="logo">dihadi<span>.</span></a>
+        <nav class="nav-links">
+            <a href="#/work" data-nav="work" data-t="nav.work">Find work</a>
+            <a href="#/hire" data-nav="hire" data-t="nav.hire">Hire</a>
+            <a href="#/sms" data-nav="sms" data-t="nav.sms">SMS line</a>
+            <a href="#/insights" data-nav="insights" data-t="nav.insights">Insights</a>
+            <a href="#/verify" data-nav="verify" data-t="nav.verify">Verify</a>
+        </nav>
+        <div class="nav-right">
+            <button class="lang" id="langBtn" title="Language">EN · हिं</button>
+            <span class="live-dot" title="Live"><i></i>Live</span>
+            <button class="profile-chip" id="profileChip"></button>
+        </div>
+    </div>
+</header>
+
+<main id="app" class="app"></main>
+
+<div id="modalRoot"></div>
+<div id="toasts" class="toasts"></div>
+
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
