@@ -4,13 +4,21 @@
 
 ## Run
 
-```bash
-mvn spring-boot:run          # or: mvn package && java -jar target/dihadi.jar
+You only need **JDK 17 or newer**. Maven is not required: the included Maven Wrapper downloads it on first run.
+
+```powershell
+# Windows (PowerShell)
+.\mvnw.cmd spring-boot:run
 ```
 
-Open http://localhost:8080. To use another port, run `PORT=9000 java -jar target/dihadi.jar`.
+```bash
+# macOS / Linux
+./mvnw spring-boot:run
+```
 
-Requirements: JDK 17 or newer and Maven 3.9 or newer. There is no database and nothing else to set up.
+Open http://localhost:8080. To build a jar instead, run `mvnw package`, then `java -jar target/dihadi.jar`. To change the port, set the `PORT` environment variable (PowerShell: `$env:PORT=9000`).
+
+There is no database and nothing else to set up.
 
 ## What makes it different
 
